@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>signup</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Nunito:200,300,400,700"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+      integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="payment.css" />
+  </head>
+  <body>
+    <nav
+      id="mainNavbar"
+      class="navbar navbar-dark navbar-expand-md fixed-top mb-5"
+    >
+      <a href="home.html" class="navbar-brand">READER'S <br />POINT</a>
+      <button
+        class="navbar-toggler"
+        data-toggle="collapse"
+        data-target="#navLinks"
+        aria-label="Toggle Navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav">
+          <li class="nav-item px-lg-4 px-xl-5">
+            <a href="home.html" class="nav-link">HOME</a>
+          </li>
+          <li class="nav-item px-lg-4 px-xl-5">
+            <a href="categories.html" class="nav-link">CATEGORIES</a>
+          </li>
+          <li class="nav-item px-lg-4 px-xl-5">
+            <a href="books.html" class="nav-link">BOOKS</a>
+          </li>
+          <li class="nav-item px-lg-4 px-xl-5">
+            <a href="cart.html" class="nav-link">CART</a>
+          </li>
+          <li class="nav-item px-lg-4 px-xl-5">
+            <a href="signin.html" class="nav-link">SIGN IN</a>
+          </li>
+          <li class="nav-item px-lg-4 px-xl-5">
+            <a href="signup.html" class="nav-link">SIGN UP</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <section class="container-fluid mt-5">
+      <div class="row align-items-center">
+        <div id="introPara" class="col text-center mt-5">
+          <h1>Almost There—Let's Complete Your Order!</h1>
+
+          <p class="intro lead d-none d-md-inline">
+            You're just one step away from diving into your next great read! 🎉
+            Securely enter your payment details below to confirm your purchase
+            and get those books on their way. We accept all major cards and
+            wallets—fast, safe, and hassle-free!
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="container mt-4">
+      <form action="#">
+        <div class="form-group">
+          <label for="name" class="text-muted d-none d-md-block"> Name: </label>
+          <input
+            type="text"
+            class="form-control"
+            id="name"
+            placeholder="Your name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="text-muted d-none d-md-block">Email:</label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            placeholder="Your email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="contact" class="text-muted d-none d-md-block"
+            >Contact number:</label
+          >
+          <input
+            type="number"
+            class="form-control"
+            id="contact"
+            placeholder="Your contact number"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="address" class="text-muted d-none d-md-block"
+            >Shipping Address:</label
+          >
+          <input
+            type="text"
+            class="form-control"
+            id="address"
+            placeholder="Your address"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="paymentMethod" class="text-muted d-none d-md-block"
+            >Payment Method:</label
+          >
+          <select
+            name="paymentMethod"
+            id="paymentMethod"
+            class="form-control"
+            required
+          >
+            <option value="" selected disabled>Payment Method</option>
+            <option value="COD">Cash on delivery</option>
+            <option value="online">Online payment</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <button type="submit" class="btn btn-outline-secondary">
+            Place Order
+          </button>
+        </div>
+      </form>
+    </section>
+    <hr class="d-block d-md-none" />
+    <div class="container text-center text-muted">
+      Want to continue shopping?
+      <a href="home.html"> <strong> Back to Shopping</strong></a>
+    </div>
+    <footer>
+      <nav id="footerNavbar" class="navbar navbar-dark navbar-expand-md">
+        <button
+          class="navbar-toggler border-0"
+          data-toggle="collapse"
+          data-target="#navLinksfooter"
+          aria-label="Toggle Navigation"
+        >
+          <span class="">Contact us</span>
+        </button>
+        <div class="collapse navbar-collapse" id="navLinksfooter">
+          <ul class="navbar-nav">
+            <li class="nav-item px-lg-4 px-xl-5">
+              <a href="#" class="nav-link">Readerspoint@gmail.com</a>
+            </li>
+            <li class="nav-item px-lg-4 px-xl-5">
+              <a href="#" class="nav-link">Contact:+927689600806</a>
+            </li>
+            <li class="nav-item px-lg-4 px-xl-5">
+              <a href="#" class="nav-link"
+                >Address:Karachi Company, Islamabad</a
+              >
+            </li>
+            <li class="nav-item px-lg-4 px-xl-5">
+              <a href="#" class="nav-link">Social Media:readerspoint</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </footer>
+    <script
+      src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+      integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
+      integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
+      integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      $(function () {
+        $(document).scroll(function () {
+          var $nav = $("#mainNavbar");
+          $nav.toggleClass("scrolled", $(this).scrollTop() > $nav.height());
+        });
+      });
+    </script>
+  </body>
+</html>

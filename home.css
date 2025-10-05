@@ -1,0 +1,214 @@
+body {
+  background-color: #f0f0f0;
+  font-family: "Nunito", sans-serif;
+}
+#mainNavbar {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+#mainNavbar .navbar-brand {
+  color: #b0a87a;
+  font-size: 1.5rem;
+  font-weight: 100;
+}
+#mainNavbar .nav-link {
+  font-weight: 100;
+
+  color: rgb(145, 132, 132);
+}
+#mainNavbar .nav-link:hover {
+  font-weight: 100;
+
+  color: #ffffff;
+}
+/* footer */
+#footerNavbar {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+#footerNavbar .navbar-brand {
+  color: #b0a87a;
+  font-size: 1.5rem;
+  font-weight: 100;
+}
+#footerNavbar .nav-link {
+  font-weight: 100;
+
+  color: rgb(145, 132, 132);
+}
+
+#footerNavbar .nav-link:hover {
+  font-weight: 100;
+
+  color: #ffffff;
+}
+#footerNavbar .navbar-toggler.navbar-toggler.border-0 {
+  text-shadow: none;
+  text-decoration: none;
+}
+
+footer .navbar.navbar-dark.navbar-expand-md {
+  color: #b0a87a;
+  background-color: #c5c3ba;
+}
+
+section h1 {
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: 200;
+  color: #b0a87a;
+}
+/* featured categories */
+section h2 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 200;
+  color: #b0a87a;
+}
+.intro {
+  line-height: 2;
+  font-size: 1.5rem;
+  color: #b0a87a;
+}
+/* categories heading */
+section h4 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 200;
+  color: #ffff99;
+}
+/* categories paragraph */
+section .lead.description {
+  color: #ffff99;
+}
+/* categories border */
+.col.py-md-5.py-2.text-center {
+  border: 1.5px solid rgba(0, 0, 0, 0.842);
+  border-radius: 10px;
+  box-shadow: 0 12px 16px 0 rgba(0, 0, 0, 0.24),
+    0 17px 50px 0 rgba(0, 0, 0, 0.19);
+}
+/* row style */
+.row {
+  margin-left: 0px;
+  margin-right: 0px;
+}
+/* book border */
+.col-md-5.py-4.text-center.mb-md-1.mb-4 {
+  border: 1.5px solid rgba(0, 0, 0, 0.842);
+  border-radius: 10px;
+  box-shadow: 0 12px 16px 0 rgba(0, 0, 0, 0.24),
+    0 17px 50px 0 rgba(0, 0, 0, 0.19);
+  width: 80%;
+}
+
+/* to scroll the navbar */
+.navbar.scrolled {
+  background-color: #c5c3ba;
+  transition: 500ms;
+}
+/* categories images */
+#mystery {
+  background-image: url(https://thumbs.dreamstime.com/b/path-dark-mystery-forest-halloween-background-77462338.jpg);
+}
+#romance {
+  background-image: url(https://www.pixelstalk.net/wp-content/uploads/image12/BEAUTI2.jpg);
+  background-position: center;
+  background-size: cover;
+}
+#science {
+  background-image: url(https://getwallpapers.com/wallpaper/full/1/1/7/1488869-full-size-science-fiction-wallpaper-sci-fi-3840x1080.jpg);
+  background-position: center;
+  background-size: cover;
+}
+#fantasy {
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtom0ZWaZDH6OqxurdfcFu3EvFnzD6S7ZEYLj5vEC-FaoO4055bagtcPrWjEtbjuVfrA4&usqp=CAU);
+  background-position: center;
+  background-size: cover;
+}
+#suspense {
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkrPi1-wXuzqLEzAMoc3531FEDakPd49pNhQ&s);
+  background-position: center;
+  background-size: cover;
+}
+#horror {
+  background-image: url(https://static.vecteezy.com/system/resources/previews/036/596/543/non_2x/ai-generated-horror-party-advertisment-background-with-copy-space-free-photo.jpg);
+  background-position: center;
+  background-size: cover;
+}
+/* image for the books */
+.img-fluid {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100px;
+  height: 200px;
+  width: 40%;
+}
+/* data for the books */
+
+a {
+  text-decoration: none;
+  color: rgb(145, 132, 132);
+}
+a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+.btn.btn-outline-secondary.p-3 {
+  color: rgb(145, 132, 132);
+}
+
+.btn.btn-outline-secondary.p-3:hover {
+  background-color: #c5c3ba;
+  color: #ffffff;
+}
+
+#mainNavbar .navbar-toggler.navbar-toggler.border-0 {
+  text-shadow: none;
+  text-decoration: none;
+}
+@media (max-width: 1200px) {
+  section h1 {
+    font-weight: 300;
+    font-size: 2.5rem;
+  }
+  section h2 {
+    font-weight: 150;
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 760px) {
+  section h1 {
+    font-weight: 800;
+    font-size: 1.5rem;
+    margin-bottom: 10%;
+  }
+  section h2 {
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-bottom: 3%;
+    margin-top: 3%;
+  }
+  section h4 {
+    padding-top: 3%;
+    padding-bottom: 3%;
+    margin-top: 4%;
+    margin-bottom: 4%;
+    justify-items: center;
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+  .img-fluid {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100px;
+    height: 120px;
+  }
+  #footerNavbar {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}
